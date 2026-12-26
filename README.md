@@ -25,7 +25,7 @@ A prototype demonstrating how a company can use AI to quickly answer questions a
 │  │ Azure Blob      │  │ Azure AI     │  │ Azure SQL        │        │
 │  │ Storage (PDFs)  │  │ Search       │  │ (business data)  │        │
 │  └─────────────────┘  │ (vectors)    │  └──────────────────┘        │
-│                        └──────────────┘                             │
+│                       └──────────────┘                              │
 │  ┌─────────────────────────────────────────────────────────────┐    │
 │  │              Azure OpenAI (Foundry)                         │    │
 │  │   • text-embedding-3-small  • Chat (GPT)                    │    │
