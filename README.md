@@ -88,7 +88,7 @@ Antwort: Am 20. Dezember waren die Säle sehr voll: CineStar München 98,67% (14
 
 ![RAG example](docs/screenshots/rag-example.png)
 
-![SQL example](docs/screenshots/sql-example.png)
+![SQL example](docs/screenshots/cd)
 
 ## Prerequisites
 
